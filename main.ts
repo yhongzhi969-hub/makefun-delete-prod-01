@@ -1,4 +1,5 @@
 // A thank-you note left on an empty table: courtesy first, catastrophe second.
+// Revised after a test run: the apology now lands last, where it stings most.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
